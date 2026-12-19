@@ -1,6 +1,6 @@
 # Privacy-Preserving Quantum Machine Learning Framework for IoMT Intrusion Detection
 
-Code for the paper *"Privacy-Preserving Quantum Machine Learning Framework for Detecting Cyber Attacks in Smart Healthcare Systems"* by Omar Farshad Jeelani and Zahra Bagheri (submitted to ISDFS 2027).
+Code for the paper *"Privacy-Preserving Quantum Machine Learning Framework for Detecting Cyber Attacks in Smart Healthcare Systems"* by Omar Farshad Jeelani and Zahra Bagheri (accepted for oral presentation at ISDFS 2027, IEEE).
 
 The framework combines a compact data re-uploading variational quantum classifier (VQC), federated averaging (FedAvg) across sites and example-level differential privacy (DP-SGD with Rényi accounting). It is evaluated on WUSTL-EHMS-2020 with device identifiers removed and blocked temporal cross-validation.
 
